@@ -165,13 +165,6 @@ curl -X POST http://localhost:3000/orders \
 - **Storage**: In-memory (JavaScript Maps)
 - **Port**: 3000
 
-## License
-
-ISC
-
-## Author
-
-[Your Name/Organization]
 
 ## Future Enhancements
 
